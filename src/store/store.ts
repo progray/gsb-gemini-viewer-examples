@@ -13,4 +13,14 @@ export const urlState = atom({
 export const collapsedState = atom({
     key: "collapsed",
     default: true
-})
+});
+
+export const selectedModelIdState = atom({
+    key: "selectedModelId",
+    default: null as string | null
+});
+
+export const isSelectionPanelVisibleState = atom({
+    key: "isSelectionPanelVisible",
+    default: false
+});
