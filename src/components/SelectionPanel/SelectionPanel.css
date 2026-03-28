@@ -1,0 +1,57 @@
+.selection-panel {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 300px;
+  height: 100%;
+  background-color: #2a2a4e;
+  border-left: 1px solid #444;
+  padding: 16px;
+  color: #fff;
+  overflow-y: auto;
+}
+
+.panel-header {
+  border-bottom: 1px solid #444;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+.panel-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.model-info {
+  margin-bottom: 12px;
+}
+
+.model-info label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.model-info span {
+  display: block;
+  padding: 4px 8px;
+  background-color: #3a3a5e;
+  border-radius: 4px;
+}
+
+.model-details {
+  margin-top: 16px;
+}
+
+.model-details label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.details-content {
+  padding: 8px;
+  background-color: #3a3a5e;
+  border-radius: 4px;
+  line-height: 1.5;
+}
