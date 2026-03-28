@@ -13,4 +13,14 @@ export const urlState = atom({
 export const collapsedState = atom({
     key: "collapsed",
     default: true
-})
+});
+
+export const selectedModelIdState = atom<string | number | null>({
+    key: "selectedModelId",
+    default: null
+});
+
+export const selectedModelInfoState = atom<any>({
+    key: "selectedModelInfo",
+    default: null
+});

@@ -26,7 +26,6 @@
     "react-router-dom": "^6.4.3",
     "react-scripts": "5.0.1",
     "recoil": "^0.7.6",
-    "typescript": "^4.8.4",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
@@ -54,26 +53,28 @@
     ]
   },
   "keywords": [
-      "webgl",
-      "threejs",
-      "three.js",
-      "3d-viewer",
-      "javascript",
-      "typescript",
-      "vue",
-      "ifc",
-      "bim",
-      "gis",
-      "cad",
-      "buildingsmart",
-      "opensource",
-      "gltf",
-      "obj",
-      "stl",
-      "pdf"
+    "webgl",
+    "threejs",
+    "three.js",
+    "3d-viewer",
+    "javascript",
+    "typescript",
+    "vue",
+    "ifc",
+    "bim",
+    "gis",
+    "cad",
+    "buildingsmart",
+    "opensource",
+    "gltf",
+    "obj",
+    "stl",
+    "pdf"
   ],
   "devDependencies": {
     "copy-webpack-plugin": "^11.0.0",
-    "react-app-rewired": "^2.2.1"
+    "jest-canvas-mock": "^2.5.2",
+    "react-app-rewired": "^2.2.1",
+    "typescript": "^5.4.5"
   }
 }
